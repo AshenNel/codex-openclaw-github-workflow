@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex OpenClaw GitHub Workflow"
+  short_description: "Manage OpenClaw work through Issues, PRs, and QA."
+  default_prompt: "Use $codex-openclaw-github-workflow to turn this software request into a GitHub Issue, OpenClaw instructions, test plan, and PR review workflow."
